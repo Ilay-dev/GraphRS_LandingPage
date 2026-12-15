@@ -45,6 +45,11 @@ export interface Translations {
     fullscreenLabel: string
     highlights: [string, string, string]
   }
+  quote: {
+    badge: string
+    text: string
+    attribution: string
+  }
 }
 
 const TRANSLATIONS: Record<Language, Translations> = {
@@ -114,6 +119,11 @@ const TRANSLATIONS: Record<Language, Translations> = {
         '100 % kostenlos & Offline-PWA',
       ],
     },
+    quote: {
+      badge: 'Stimme aus der Industrie',
+      text: '„Ihr Projekt verbindet auf spannende Weise Mathematiklernen, Softwareentwicklung und praktische Hardware-Anwendungen.“',
+      attribution: 'Major Tech Company',
+    },
   },
   en: {
     nav: {
@@ -181,6 +191,11 @@ const TRANSLATIONS: Record<Language, Translations> = {
         '100% Free & Offline PWA',
       ],
     },
+    quote: {
+      badge: 'Industry Recognition',
+      text: '“Your project combines math learning, software development, and practical hardware applications in an exciting way.”',
+      attribution: 'Major Tech Company',
+    },
   },
   ru: {
     nav: {
@@ -247,6 +262,11 @@ const TRANSLATIONS: Record<Language, Translations> = {
         'Цифровой черновик и ИИ Pi',
         'Бесплатно и работает офлайн (PWA)',
       ],
+    },
+    quote: {
+      badge: 'Отзыв из индустрии',
+      text: '«Ваш проект увлекательным образом объединяет изучение математики, разработку программного обеспечения и практическое применение оборудования.»',
+      attribution: 'Major Tech Company',
     },
   },
 }

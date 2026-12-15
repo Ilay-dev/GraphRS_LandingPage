@@ -4,6 +4,7 @@ import { AmbientBackdrop } from './components/AmbientBackdrop'
 import { HeroSection } from './components/HeroSection'
 import { FeaturesShowcase } from './components/FeaturesShowcase'
 import { VideoDemoSection } from './components/VideoDemoSection'
+import { QuoteSection } from './components/QuoteSection'
 
 export function App() {
   return (
@@ -15,6 +16,7 @@ export function App() {
           <HeroSection />
           <FeaturesShowcase />
           <VideoDemoSection />
+          <QuoteSection />
         </div>
       </main>
     </LanguageProvider>
