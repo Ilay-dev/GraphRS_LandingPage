@@ -19,7 +19,7 @@
     &nbsp;&middot;&nbsp;
     <a href="https://github.com/Lukas-eft/GraphRS_app">Graph.Rs App Repository</a>
     &nbsp;&middot;&nbsp;
-    <a href="#deploy-on-vercel">Deploy on Vercel</a>
+    <a href="#deploy-on-vercel">Deploy on Vercel.</a>
   </p>
 </div>
 
