@@ -4,6 +4,7 @@ const SUPPORTERS = [
   {
     id: 'eckstein-komponente',
     name: 'Eckstein Komponente',
+    href: 'https://www.eckstein-shop.de/',
     src: '/logos/eckstein-komponente.png',
     imgClass: 'h-8 sm:h-9 w-auto object-contain',
     pillClass: 'bg-white/95 px-3.5 py-1.5 rounded-xl',
@@ -11,6 +12,7 @@ const SUPPORTERS = [
   {
     id: 'roboter-bausatz',
     name: 'Roboter Bausatz',
+    href: 'https://www.roboter-bausatz.de/',
     src: '/logos/roboter-bausatz.png',
     imgClass: 'h-7 sm:h-8 w-auto object-contain',
     pillClass: 'bg-white/95 px-3.5 py-1.5 rounded-xl',
@@ -35,9 +37,13 @@ export function LogoMarquee() {
               aria-hidden={dupIndex > 0}
             >
               {SUPPORTERS.map((supporter) => (
-                <div
+                <a
                   key={`${dupIndex}-${supporter.id}`}
-                  className={`shrink-0 opacity-90 shadow-[0_4px_20px_rgba(0,0,0,0.4)] transition-all duration-200 hover:scale-[1.03] hover:opacity-100 ${supporter.pillClass}`}
+                  href={supporter.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={supporter.name}
+                  className={`block shrink-0 opacity-90 shadow-[0_4px_20px_rgba(0,0,0,0.4)] transition-all duration-200 hover:scale-[1.03] hover:opacity-100 ${supporter.pillClass}`}
                 >
                   <img
                     src={supporter.src}
@@ -45,7 +51,7 @@ export function LogoMarquee() {
                     className={supporter.imgClass}
                     loading="lazy"
                   />
-                </div>
+                </a>
               ))}
             </div>
           ))}
