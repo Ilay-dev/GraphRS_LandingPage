@@ -260,8 +260,8 @@ export function VideoAndFooter() {
 
           <div className="mt-10 flex flex-col items-center justify-between gap-3 font-mono-code text-[11.5px] text-[#71717a] sm:flex-row">
             <span className="flex items-center gap-2 text-[#e4e4e7]">
-              <PiLogo className="h-4 w-4 text-[#fafafa]" />
-              Graph.Rs
+              <PiLogo className="h-5 w-5 text-[#fafafa]" />
+              Graph.rs(a)
             </span>
             <span>{t.footer.rights}</span>
           </div>
