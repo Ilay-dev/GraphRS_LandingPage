@@ -1,24 +1,22 @@
 import { LanguageProvider } from './lib/i18n'
 import { SmoothScroll } from './components/SmoothScroll'
-import { AmbientBackdrop } from './components/AmbientBackdrop'
+import { Navbar } from './components/Navbar'
 import { HeroSection } from './components/HeroSection'
-import { FeaturesShowcase } from './components/FeaturesShowcase'
-import { VideoDemoSection } from './components/VideoDemoSection'
-import { QuoteSection } from './components/QuoteSection'
+import { PillarsShowcase } from './components/PillarsShowcase'
+import { VideoAndFooter } from './components/VideoAndFooter'
 
 export function App() {
   return (
     <LanguageProvider>
-      <main className="relative min-h-screen w-full">
+      <div className="min-h-screen w-full text-[#fafafa]">
         <SmoothScroll />
-        <AmbientBackdrop />
-        <div className="relative z-10">
+        <Navbar />
+        <main>
           <HeroSection />
-          <FeaturesShowcase />
-          <VideoDemoSection />
-          <QuoteSection />
-        </div>
-      </main>
+          <PillarsShowcase />
+          <VideoAndFooter />
+        </main>
+      </div>
     </LanguageProvider>
   )
 }

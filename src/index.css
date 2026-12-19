@@ -7,23 +7,9 @@
   --foreground: #fafafa;
   --card: #141416;
   --card-elevated: #18181b;
-  --card-foreground: #fafafa;
-  --popover: #18181b;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #18181b;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
   --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --destructive: #dc2626;
-  --destructive-foreground: #fafafa;
   --border: #27272a;
   --border-strong: #3f3f46;
-  --input: #27272a;
-  --ring: #d4d4d8;
 }
 
 @layer base {
@@ -36,136 +22,65 @@
     scroll-behavior: auto !important;
   }
 
-  .lenis.lenis-smooth [data-lenis-prevent] {
-    overscroll-behavior: contain;
-  }
-
-  .lenis.lenis-stopped {
-    overflow: hidden;
-  }
-
   html,
   body {
     background-color: #0c0c0e;
     background-image: radial-gradient(#27272a 1px, transparent 1px);
-    background-size: 20px 20px;
+    background-size: 22px 22px;
     background-attachment: fixed;
-    color: var(--foreground);
+    color: #fafafa;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   ::-webkit-scrollbar {
     width: 6px;
-    height: 6px;
   }
-
   ::-webkit-scrollbar-track {
     background: #0c0c0e;
   }
-
   ::-webkit-scrollbar-thumb {
-    background: var(--border);
+    background: #27272a;
     border-radius: 9999px;
   }
-
   ::-webkit-scrollbar-thumb:hover {
     background: #3f3f46;
   }
 }
 
-.font-serif-italic {
-  font-family: 'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-  font-style: italic;
-  font-weight: 400;
+.font-syne {
+  font-family: 'Syne', 'Inter', sans-serif;
 }
 
 .font-mono-code {
-  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
 }
 
-/* Liquid Glass Navbar Surface */
-.liquid-glass-nav {
+.spatial-glass {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 24, 27, 0.82) 0%,
+    rgba(14, 14, 17, 0.92) 100%
+  );
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 28px 70px -24px rgba(0, 0, 0, 0.88);
+}
+
+.spatial-nav {
   background: linear-gradient(
     180deg,
     rgba(39, 39, 42, 0.52) 0%,
-    rgba(20, 20, 22, 0.65) 55%,
-    rgba(12, 12, 14, 0.62) 100%
+    rgba(20, 20, 22, 0.68) 60%,
+    rgba(12, 12, 14, 0.72) 100%
   );
-  backdrop-filter: blur(22px) saturate(165%);
-  -webkit-backdrop-filter: blur(22px) saturate(165%);
-  border: 1px solid rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.2),
-    inset 0 -1px 0 0 rgba(255, 255, 255, 0.04),
-    0 16px 40px -12px rgba(0, 0, 0, 0.72),
-    0 4px 16px -4px rgba(0, 0, 0, 0.45);
-}
-
-.liquid-glass-nav::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  background: radial-gradient(
-    120% 80% at 50% 0%,
-    rgba(255, 255, 255, 0.12) 0%,
-    rgba(255, 255, 255, 0.02) 45%,
-    transparent 75%
-  );
-}
-
-@keyframes marquee-scroll {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-@keyframes float-slow {
-  0%,
-  100% {
-    transform: translateY(-50%) translateY(0px);
-  }
-  50% {
-    transform: translateY(-50%) translateY(-8px);
-  }
-}
-
-.animate-float-slow {
-  animation: float-slow 5.5s ease-in-out infinite;
-}
-
-.animate-float-delayed {
-  animation: float-slow 6.2s ease-in-out 1.4s infinite;
-}
-
-.animate-marquee {
-  display: flex;
-  width: max-content;
-  animation: marquee-scroll 26s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
-}
-
-.marquee-mask {
-  mask-image: linear-gradient(
-    to right,
-    transparent 0%,
-    rgba(0, 0, 0, 1) 16%,
-    rgba(0, 0, 0, 1) 84%,
-    transparent 100%
-  );
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent 0%,
-    rgba(0, 0, 0, 1) 16%,
-    rgba(0, 0, 0, 1) 84%,
-    transparent 100%
-  );
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 16px 40px -12px rgba(0, 0, 0, 0.72);
 }
