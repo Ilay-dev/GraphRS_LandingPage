@@ -128,10 +128,6 @@ export function HeroSection() {
               )
             })}
           </div>
-
-          <p className="mt-2 font-mono-code text-[11px] text-[#71717a] sm:mt-3 sm:text-[11.5px]">
-            {t.hero.tapHint}
-          </p>
         </div>
 
         {/* Supporters */}
