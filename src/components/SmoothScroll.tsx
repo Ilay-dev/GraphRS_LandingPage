@@ -10,10 +10,10 @@ export function SmoothScroll() {
     if (prefersReducedMotion) return
 
     const lenis = new Lenis({
-      lerp: 0.085,
+      lerp: 0.22,
       smoothWheel: true,
-      wheelMultiplier: 0.9,
-      touchMultiplier: 1.4,
+      wheelMultiplier: 1,
+      touchMultiplier: 1,
     })
 
     let rafId = 0
@@ -34,14 +34,14 @@ export function SmoothScroll() {
 
       if (href === '#') {
         e.preventDefault()
-        lenis.scrollTo(0, { duration: 1.3 })
+        lenis.scrollTo(0, { duration: 0.75 })
         return
       }
 
       const section = document.querySelector(href)
       if (section instanceof HTMLElement) {
         e.preventDefault()
-        lenis.scrollTo(section, { duration: 1.35, offset: -20 })
+        lenis.scrollTo(section, { duration: 0.8, offset: -20 })
       }
     }
 
